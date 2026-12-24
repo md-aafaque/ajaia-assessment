@@ -4,14 +4,14 @@ Thank you for the opportunity to work on this assignment. Below you will find al
 
 ## Deliverables
 
-- **Source Code**: [GitHub Repository](https://github.com/aafaque2/ajaia-assessment)
+- **Source Code**: [GitHub Repository](https://github.com/md-aafaque/ajaia-assessment)
 - **Deployment URL**: [Live Application URL](https://ajaia-assessment-og.vercel.app/)
 - **Walkthrough Video**: [YouTube Walkthrough](https://youtu.be/bu80Ng2Eb8s)
 
 *Documentation Files:*
-- **README**: [README.md](https://github.com/aafaque2/ajaia-assessment/blob/main/README.md) - Project overview and local setup instructions.
-- **Architecture Note**: [ARCHITECTURE.md](https://github.com/aafaque2/ajaia-assessment/blob/main/ARCHITECTURE.md) - System design, database schema, and tradeoffs.
-- **AI Workflow Note**: [AI_WORKFLOW.md](https://github.com/aafaque2/ajaia-assessment/blob/main/AI_WORKFLOW.md) - Details on how AI tools were utilized during development.
+- **README**: [README.md](https://github.com/md-aafaque/ajaia-assessment/blob/main/README.md) - Project overview and local setup instructions.
+- **Architecture Note**: [ARCHITECTURE.md](https://github.com/md-aafaque/ajaia-assessment/blob/main/ARCHITECTURE.md) - System design, database schema, and tradeoffs.
+- **AI Workflow Note**: [AI_WORKFLOW.md](https://github.com/md-aafaque/ajaia-assessment/blob/main/AI_WORKFLOW.md) - Details on how AI tools were utilized during development.
 
 ## Test Accounts
 
