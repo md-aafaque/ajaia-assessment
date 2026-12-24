@@ -1,3 +1,5 @@
+> Take-home assignment for Ajaia (Jul 2026). Time-boxed; trade-offs are in [ARCHITECTURE.md](./ARCHITECTURE.md), known limitations in [SUBMISSION.md](./SUBMISSION.md).
+
 # Collaborative Document Editor
 
 A lightweight collaborative document editor inspired by Google Docs, allowing users to create, edit, format, upload, and share text documents. Built as a coherent full-stack application demonstrating rich-text editing, file imports, basic sharing workflows, and durable persistence.
